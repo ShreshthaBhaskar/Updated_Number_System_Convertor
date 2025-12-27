@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+    <div id="con1">
+        <p id="para"><u>Number System Convertor</u></p>
+        <select name="n1" id="num1" onchange="setValue1()">
+            <option value="">Number</option>
+            <option value="binary">Binary</option>
+            <option value="octal">Octal</option>
+            <option value="decimal">Decimal</option>
+            <option value="hexadecimal">Hexadecimal</option>
+        </select>
+        <select name="n2" id="num2" onchange="setValue2()">
+            <option value="" >Convert to </option>
+            <option value="binary">Binary</option>
+            <option value="octal">Octal</option>
+            <option value="decimal">Decimal</option>
+            <option value="hexadecimal">Hexadecimal</option>
+        </select><br><br>
+        <input type="text" id="input1" class="abc">
+        <input type="text" id="input2" class="abc"><br><br>
+        <input type="text" id="input3">
+        <input type="text" id="input4"><br><br>
+        <button type="submit" class="but" id="but1" onclick="Calculation()">Convert</button>
+        <button type="submit" class="but" id="but2" onclick="reset()">Reset</button><br><br>
+        <input type="text" id="input5" class="xyz"><br>
+        <input type="text" id="input6" class="mno"><br>
+        <input type="text" id="input7" class="xyz"><br>
+        <input type="text" id="input8" class="mno">
+        
+    </div>
+<script src="index.js"></script>    
+</body>
+</html>
